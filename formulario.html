@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Formulario Validado</title>
+</head>
+<body>
+
+<h2>Formulario de Registro</h2>
+
+<form>
+    <table border="1" cellpadding="5">
+
+        <tr>
+            <td>Nombres:</td>
+            <td>
+                <input type="text" name="nombres" required
+                pattern="[A-Za-zÁÉÍÓÚáéíóúñÑ ]+"
+                title="Solo letras">
+            </td>
+        </tr>
+
+        <tr>
+            <td>Número de cédula:</td>
+            <td>
+                <input type="text" name="cedula" required
+                pattern="[0-9]+"
+                title="Solo números">
+            </td>
+        </tr>
+
+        <tr>
+            <td>Fecha de nacimiento:</td>
+            <td>
+                <input type="date" name="fecha" required>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Ciudad:</td>
+            <td>
+                <input type="text" name="ciudad" required
+                pattern="[A-Za-zÁÉÍÓÚáéíóúñÑ ]+"
+                title="Solo letras">
+            </td>
+        </tr>
+
+        <tr>
+            <td>Correo:</td>
+            <td>
+                <input type="email" name="correo" required>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Teléfono:</td>
+            <td>
+                <input type="text" name="telefono" required
+                pattern="[0-9]+"
+                title="Solo números">
+            </td>
+        </tr>
+
+        <tr>
+            <td>Dirección:</td>
+            <td>
+                <textarea name="direccion" required></textarea>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Estado civil:</td>
+            <td>
+                <select name="estado" required>
+                    <option value="">Seleccione...</option>
+                    <option>Soltero</option>
+                    <option>Casado</option>
+                    <option>Divorciado</option>
+                    <option>Viudo</option>
+                </select>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Etnia:</td>
+            <td>
+                <select name="etnia" required>
+                    <option value="">Seleccione...</option>
+                    <option>Mestizo</option>
+                    <option>Indígena</option>
+                    <option>Afroecuatoriano</option>
+                    <option>Blanco</option>
+                    <option>Montubio</option>
+                </select>
+            </td>
+        </tr>
+
+        <tr>
+            <td>Género:</td>
+            <td>
+                <input type="radio" name="genero" required> Masculino
+                <input type="radio" name="genero"> Femenino
+                <input type="radio" name="genero"> Otro
+            </td>
+        </tr>
+
+        <tr>
+            <td>Gustos personales:</td>
+            <td>
+                <input type="checkbox"> Deportes
+                <input type="checkbox"> Música
+                <input type="checkbox"> Lectura
+                <input type="checkbox"> Tecnologías
+                <input type="checkbox"> Otros
+            </td>
+        </tr>
+
+        <tr>
+            <td colspan="2" align="center">
+                <input type="submit" value="Enviar">
+                <input type="reset" value="Limpiar">
+            </td>
+        </tr>
+
+    </table>
+</form>
+
+</body>
+</html>
